@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+/* ── Design tokens ─────────────────────────────────────────────────────────── */
+:root {
+  /* purples */
+  --ink:    #0e0618;
+  --p900:   #180b2e;
+  --p800:   #2e1459;
+  --p700:   #4c2292;
+  --p600:   #6d3abf;
+  --p500:   #8e55d8;
+  --p400:   #ae81ea;
+  --p300:   #cdb0f7;
+  --p200:   #e5d6fc;
+  --p100:   #f4eefe;
+
+  /* accents */
+  --rose:   #e8a0b4;
+  --gold:   #d4a84b;
+  --gold2:  #f0cc80;
+  --cream:  #fdf9f2;
+
+  /* typography */
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body:    'Plus Jakarta Sans', sans-serif;
+
+  /* radius */
+  --r-sm:   8px;
+  --r-md:   14px;
+  --r-lg:   20px;
+  --r-xl:   28px;
+  --r-pill: 999px;
+
+  /* shadows */
+  --sh-purple: 0 6px 28px rgba(109, 58, 191, 0.38);
+  --sh-gold:   0 6px 28px rgba(212, 168, 75,  0.38);
+  --sh-green:  0 6px 28px rgba(37,  211, 102, 0.28);
+
+  --t: all 0.2s ease;
+}
+
+/* ── Reset ──────────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background:  var(--ink);
+  color:       var(--cream);
+  min-height:  100vh;
+  overflow-x:  hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track  { background: var(--p900); }
+::-webkit-scrollbar-thumb  { background: var(--p700); border-radius: 3px; }
+
+button  { cursor: pointer; font-family: var(--font-body); }
+input, textarea { font-family: var(--font-body); }
+
+.wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* grain overlay */
+body::after {
+  content: '';
+  position: fixed; inset: 0;
+  pointer-events: none; z-index: 9999;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  opacity: .5;
+}

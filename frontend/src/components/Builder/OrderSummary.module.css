@@ -1,0 +1,19 @@
+.box {
+  background: rgba(46,20,89,.45);
+  border: 1.5px solid rgba(174,129,234,.25);
+  border-radius: var(--r-lg); padding: 1.3rem 1.5rem; margin-top: .5rem;
+}
+.row {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: .8rem; padding: .42rem 0; font-size: .86rem;
+  border-bottom: 1px solid rgba(109,58,191,.1);
+}
+.row:last-child { border-bottom: none; }
+.label { color: var(--p300); flex-shrink: 0; }
+.val   { color: var(--cream); text-align: right; }
+.total {
+  border-top: 1px solid rgba(174,129,234,.18) !important;
+  margin-top: .4rem; padding-top: .85rem !important;
+  font-size: 1.05rem !important; font-weight: 700;
+}
+.price { color: var(--gold2); font-weight: 800; }

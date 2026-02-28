@@ -1,0 +1,16 @@
+.float {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: 150;
+  width: 60px; height: 60px; border-radius: 50%;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  display: flex; align-items: center; justify-content: center;
+  color: white; box-shadow: var(--sh-green); transition: var(--t);
+  text-decoration: none;
+}
+.float:hover { transform: scale(1.1) translateY(-3px); box-shadow: 0 14px 40px rgba(37,211,102,.5); }
+
+.pulse {
+  position: absolute; inset: -4px; border-radius: 50%;
+  background: rgba(37,211,102,.25);
+  animation: pulse 2.3s ease-out infinite;
+}
+@keyframes pulse { 0%{ opacity:.7; transform:scale(1); } 100%{ opacity:0; transform:scale(1.7); } }

@@ -1,0 +1,77 @@
+.section { padding: 5rem 0 7rem; }
+
+.header   { margin-bottom: 2.5rem; }
+.title    { font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; margin-bottom: .3rem; }
+.sub      { color: var(--p300); font-size: .95rem; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.steps {}
+
+.sidebar {}
+
+.stickyBox {
+  position: sticky; top: 86px;
+  background: rgba(46,20,89,.28);
+  border: 1.5px solid rgba(174,129,234,.18);
+  border-radius: var(--r-xl);
+  padding: 1.6rem;
+}
+
+.sidebarTitle {
+  font-family: var(--font-display);
+  font-size: 1.25rem; font-weight: 700;
+  color: var(--p200); margin-bottom: .7rem;
+}
+
+.addBtn {
+  width: 100%; margin-top: 1.3rem;
+  background: linear-gradient(135deg, var(--p700), var(--p600));
+  border: none; border-radius: var(--r-md);
+  padding: 1rem; color: white;
+  font-size: .95rem; font-weight: 700;
+  transition: var(--t); box-shadow: var(--sh-purple);
+  letter-spacing: .01em;
+}
+.addBtn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(109,58,191,.5); }
+.addBtn.done { background: linear-gradient(135deg, #2a7d4f, #1a6040); box-shadow: 0 6px 24px rgba(37,140,80,.4); }
+
+.waSendBtn {
+  width: 100%; margin-top: .65rem;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  border: none; border-radius: var(--r-md);
+  padding: 1rem;
+  color: white; font-size: .95rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; gap: .6rem;
+  transition: var(--t); box-shadow: 0 6px 24px rgba(37,211,102,.35);
+}
+.waSendBtn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(37,211,102,.45); }
+.waSendBtn:disabled { opacity: .7; cursor: not-allowed; }
+
+.spinner {
+  width: 18px; height: 18px;
+  border: 2.5px solid rgba(255,255,255,.3); border-top-color: white;
+  border-radius: 50%; animation: spin .7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.cartLink {
+  width: 100%; margin-top: .65rem;
+  background: transparent;
+  border: 1.5px solid rgba(174,129,234,.25);
+  border-radius: var(--r-md);
+  padding: .72rem;
+  color: var(--p300); font-size: .88rem; font-weight: 500;
+  transition: var(--t);
+}
+.cartLink:hover { border-color: var(--p400); color: var(--cream); }
+
+@media (max-width: 920px) {
+  .layout { grid-template-columns: 1fr; }
+  .stickyBox { position: static; }
+}

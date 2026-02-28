@@ -1,0 +1,32 @@
+.grid     { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px,1fr)); gap: .7rem; }
+.gridWide { display: grid; grid-template-columns: repeat(auto-fill, minmax(155px,1fr)); gap: .7rem; }
+
+.tags { display: flex; flex-wrap: wrap; gap: .45rem; }
+
+.tag {
+  display: inline-flex; align-items: center; gap: .38rem;
+  background: rgba(46,20,89,.5);
+  border: 1.5px solid rgba(109,58,191,.2);
+  border-radius: var(--r-pill);
+  padding: .52rem 1rem;
+  color: var(--p200); font-size: .82rem; transition: var(--t);
+}
+.tag:hover { border-color: var(--p400); }
+.tag.active {
+  background: rgba(109,58,191,.3);
+  border-color: var(--p400); color: white;
+  box-shadow: 0 0 0 2px rgba(142,85,216,.2);
+}
+.tagPrice { color: var(--gold2); font-weight: 700; font-size: .73rem; }
+
+.input {
+  width: 100%;
+  background: rgba(46,20,89,.38);
+  border: 1.5px solid rgba(109,58,191,.2);
+  border-radius: var(--r-md);
+  padding: .88rem 1.1rem;
+  color: var(--cream); font-size: .9rem; resize: none; outline: none;
+  transition: var(--t);
+}
+.input:focus       { border-color: var(--p400); }
+.input::placeholder { color: var(--p400); }

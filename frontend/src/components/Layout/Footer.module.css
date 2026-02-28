@@ -1,0 +1,15 @@
+.footer {
+  border-top: 1px solid rgba(174,129,234,.12);
+  padding: 3rem 2.5rem;
+  text-align: center;
+}
+.inner { max-width: 600px; margin: 0 auto; }
+.brand {
+  font-family: var(--font-display);
+  font-size: 1.5rem; font-weight: 700; font-style: italic;
+  background: linear-gradient(135deg, var(--gold2), var(--p300));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  margin-bottom: .8rem;
+}
+.tagline { color: var(--p400); font-size: .9rem; line-height: 1.6; margin-bottom: 1rem; }
+.copy    { color: var(--p700); font-size: .75rem; }

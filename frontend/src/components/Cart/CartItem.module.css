@@ -1,0 +1,16 @@
+.item {
+  background: rgba(46,20,89,.4);
+  border: 1px solid rgba(109,58,191,.18);
+  border-radius: var(--r-md);
+  padding: 1rem; margin-bottom: .65rem; position: relative;
+}
+.rm {
+  position: absolute; top: .7rem; right: .7rem;
+  background: rgba(180,40,40,.2); border: none; border-radius: 50%;
+  width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;
+  color: #f87171; transition: var(--t);
+}
+.rm:hover { background: rgba(180,40,40,.4); }
+.title  { font-family: var(--font-display); font-size: .95rem; margin-bottom: .3rem; }
+.detail { font-size: .76rem; color: var(--p300); line-height: 1.65; }
+.price  { font-size: .88rem; font-weight: 700; color: var(--gold2); margin-top: .5rem; }
